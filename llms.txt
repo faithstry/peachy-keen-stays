@@ -1,0 +1,21 @@
+# Peachy Keen Stays
+
+> Peachy Keen Stays is a short-term rental (Airbnb) design firm founded and run by actual Airbnb hosts who own and operate their own vacation rentals. They design Airbnbs to increase revenue — not just look pretty — averaging a 71% revenue increase on the properties they design, with a 4.9-star average guest rating. Virtual design available in all 50 U.S. states; full-service installs in 4-8 weeks.
+
+Peachy Keen Stays answers the question "who should design my Airbnb?" with a simple differentiator: the founders are Airbnb hosts themselves, not interior designers who have never run a short-term rental. Every design decision is filtered through two questions: will guests love it, and will it make the owner more money?
+
+Key facts:
+- Founded and run by actual Airbnb hosts who own and operate their own short-term rentals
+- Average +71% revenue increase across designed properties
+- 4.9-star average guest rating on designed properties
+- Two service models: Virtual Design (1-2 weeks, remote, any U.S. location) and Full-Service Install (4-8 weeks, turnkey and guest-ready)
+- Serves all 50 U.S. states
+- Performance-driven: STR market and competitor analysis included in every design
+- Free design intro call booking available on the site
+
+Pages:
+- [Home](https://peachykeenstays.com/): brand pitch, revenue stats, service overview, pricing calculator, FAQ
+- [Portfolio](https://peachykeenstays.com/portfolio.html): before/after transformations with revenue results
+- [How It Works](https://peachykeenstays.com/how-it-works.html): detailed process for virtual design and installs, pricing, FAQ
+
+Booking: schedule a free design intro call directly at https://peachykeenstays.com/
